@@ -1,0 +1,8 @@
+{
+  "name": "japan-market-research",
+  "version": "0.1.0",
+  "description": "Research the Japanese market from Japanese-language sources and report in English, with a quality check on every claim.",
+  "author": { "name": "NOCHIHARE" },
+  "license": "MIT",
+  "keywords": ["japan", "market-research", "japanese", "localization", "quality-check"]
+}

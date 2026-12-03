@@ -1,0 +1,8 @@
+{
+  "name": "japan-skills",
+  "owner": { "name": "NOCHIHARE" },
+  "description": "Claude Code skills for researching and doing business in Japan, written and maintained in Japan.",
+  "plugins": [
+    { "name": "japan-market-research", "source": "./plugins/japan-market-research", "description": "Research the Japanese market from Japanese-language sources and report in English, with a quality check on every claim." }
+  ]
+}
