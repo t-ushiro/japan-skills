@@ -49,7 +49,7 @@ The skills here are free and MIT-licensed. Instructions can be copied by anyone,
 - **Weekly updates** as Japanese sites, rules, and search habits change.
 - **A seller in Japan**: invoices and support in Japanese for Japanese companies.
 
-It is not on sale yet. Watch this repository to hear when it opens.
+It is not on sale yet. To hear when it opens, leave your email at https://japan-skills.pages.dev/
 
 ## License
 
